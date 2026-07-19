@@ -12,8 +12,8 @@ A step up from the POC tier: real per-user JWT auth, durable run state that surv
 | --- | --- | --- |
 | POC | You're prototyping the agent flow itself. In-memory state, minutes to first run. | [agent-template-orchestrator-poc](https://github.com/MettaSurendhar/agent-template-orchestrator-poc) |
 | **Intermediate (this repo)** | You have real users who need their runs isolated from each other, and runs need to survive a restart. | — |
-| Advanced (LangGraph) | You're deploying for a real team/organization: Postgres-backed state at scale, SSO, per-team isolation, a review queue. | *(pick tier — coming soon)* |
-| Advanced (AWS Strands) | Same production-grade feature set as Advanced (LangGraph), built on AWS Strands Agents SDK instead — pick based on which framework fits your stack/team. | *(pick tier — coming soon)* |
+| Advanced (LangGraph) | You're deploying for a real team/organization: Postgres-backed state at scale, SSO, per-team isolation, a review queue. | [agent-template-orchestrator-advanced-langgraph](https://github.com/MettaSurendhar/agent-template-orchestrator-advanced-langgraph) |
+| Advanced (AWS Strands) | Same production-grade feature set as Advanced (LangGraph), built on AWS Strands Agents SDK instead — pick based on which framework fits your stack/team. | [agent-template-orchestrator-advanced-strands](https://github.com/MettaSurendhar/agent-template-orchestrator-advanced-strands) |
 
 Move down to POC if you don't yet have real user accounts and don't care whether runs survive a restart. Move up to one of the advanced tiers when you have multiple *teams* (not just users) needing isolation, need SSO, or need production-scale concurrent-write handling that SQLite isn't built for.
 
